@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зерно</title>
+<link rel="stylesheet" href="/css/styles.css">
+<script src="/thirdparty/analytics.js" async></script>
+<script src="/js/app.js" defer></script>
+</head>
+<body>
+
+<div id="promo-slot" class="promo-slot"></div>
+
+<header class="top">
+  <div class="logo">Зерно</div>
+  <nav>
+    <a href="#menu">Меню</a>
+    <a href="#about">О нас</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <picture>
+    <source type="image/webp" srcset="/img/hero-640.webp 640w, /img/hero-1280.webp 1280w" sizes="100vw">
+    <img class="hero-img"
+         src="/img/hero-1280.webp"
+         alt="Свежеобжаренный кофе Зерно"
+         width="1280" height="640"
+         fetchpriority="high">
+  </picture>
+  <div class="hero-text">
+    <h2>Кофе, который хочется пить медленно</h2>
+    <p>Обжариваем зерно в Екатеринбурге каждую неделю и привозим свежим к вам домой.</p>
+    <button class="btn" id="order">Заказать</button>
+  </div>
+</section>
+
+<main>
+  <section id="menu">
+    <h2>Наши сорта</h2>
+    <div class="cards">
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p1-320.webp 320w, /img/p1-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p1-640.webp" alt="Эфиопия Иргачеффе" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Эфиопия Иргачеффе</h3>
+        <p>Цветочный аромат, нотки бергамота и персика. Светлая обжарка.</p>
+        <span class="price">690 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p2-320.webp 320w, /img/p2-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p2-640.webp" alt="Колумбия Супремо" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Колумбия Супремо</h3>
+        <p>Мягкий карамельный вкус с горьковатым шоколадным послевкусием.</p>
+        <span class="price">590 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p3-320.webp 320w, /img/p3-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p3-640.webp" alt="Бразилия Сантос" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Бразилия Сантос</h3>
+        <p>Ореховая сладость, низкая кислотность, идеален для молочных напитков.</p>
+        <span class="price">540 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p4-320.webp 320w, /img/p4-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p4-640.webp" alt="Кения АА" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Кения АА</h3>
+        <p>Яркая ягодная кислотность, сочное послевкусие чёрной смородины.</p>
+        <span class="price">760 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p5-320.webp 320w, /img/p5-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p5-640.webp" alt="Гватемала Антигуа" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Гватемала Антигуа</h3>
+        <p>Сбалансированный вкус какао и специй, плотное тело.</p>
+        <span class="price">640 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+      <article class="card">
+        <picture>
+          <source type="image/webp" srcset="/img/p6-320.webp 320w, /img/p6-640.webp 640w" sizes="(max-width: 600px) 320px, 640px">
+          <img src="/img/p6-640.webp" alt="Эспрессо-смесь «Зерно»" width="640" height="427" loading="lazy">
+        </picture>
+        <h3>Эспрессо-смесь «Зерно»</h3>
+        <p>Наш фирменный купаж из трёх стран, для эспрессо и фильтра.</p>
+        <span class="price">620 ₽</span>
+        <button class="btn add">В корзину</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>О нас</h2>
+    <p>Мы начинали в маленьком гараже с одной жаровни и пары друзей-энтузиастов. Сегодня мы
+    обжариваем несколько сотен килограммов зерна в неделю, но подход остался прежним: покупаем напрямую
+    у небольших ферм, обжариваем малыми партиями и отправляем в течение суток после обжарки.</p>
+  </section>
+
+  <section id="reviews">
+    <h2>Отзывы</h2>
+    <div class="reviews" id="reviews-list"></div>
+  </section>
+</main>
+
+<footer id="contacts">
+  <p>Екатеринбург, ул. Образцовая, 1 · +7 (343) 000-00-00 · hello@zerno.example</p>
+</footer>
+
+</body>
+</html>
