@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  color: #2b2118;
+  background: #fdf8f2;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+
+/* Шапка сайта */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid #e6d5c1;
+  padding-top: 24px;
+  padding-bottom: 20px;
+}
+
+.site-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #4a3222;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5c3d28;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #f0e2d2;
+  color: #2b2118;
+}
+
+/* Главный баннер и заголовки */
+.hero {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(74, 50, 34, 0.1);
+  margin-top: 8px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  color: #3a2618;
+  margin: 28px 0 12px;
+}
+
+.big, main h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #4a3222;
+  margin: 32px 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #ead8c3;
+}
+
+/* Обычные ссылки в тексте */
+main a {
+  color: #7c4d2b;
+  font-weight: 600;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+main a:hover {
+  color: #3a2618;
+}
+
+/* Карточки напитков на главной */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 16px 0 24px;
+}
+
+.card {
+  flex: 1 1 260px;
+  background: #ffffff;
+  border: 1px solid #ead8c3;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(74, 50, 34, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(74, 50, 34, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin: 12px 0 6px;
+  color: #3a2618;
+}
+
+.card p {
+  margin: 0;
+  color: #594636;
+  font-size: 0.95rem;
+}
+
+/* Списки позиций на странице меню */
+main ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  background: #ffffff;
+  border: 1px solid #ead8c3;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+main ul li {
+  padding: 12px 18px;
+  border-bottom: 1px solid #f2e6d8;
+  font-size: 1.02rem;
+}
+
+main ul li:last-child {
+  border-bottom: none;
+}
+
+main ul li:hover {
+  background-color: #fcf7f0;
+}
+
+/* Подвал */
+footer {
+  border-top: 1px solid #e6d5c1;
+  margin-top: 40px;
+  padding-top: 20px;
+  padding-bottom: 32px;
+  font-size: 0.9rem;
+  color: #6b5645;
+  text-align: center;
+}
